@@ -1,0 +1,16 @@
+__pycache__/
+*.egg-info/
+.venv/
+dist/
+build/
+.ruff_cache/
+.pytest_cache/
+
+# pages made while trying the program; only the E major example is kept
+examples/*
+!examples/README.md
+!examples/bwv878-fugue.musicxml
+!examples/bwv878-fugue.html
+*.partimento.html
+*.partimento.json
+*.review.md
